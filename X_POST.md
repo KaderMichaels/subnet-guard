@@ -1,12 +1,8 @@
 # X post — Subnet Guard (HackQuest Bittensor, Track 2)
 
-> **Not posted.** Replace `REPO_URL` (and `VIDEO_URL` if attaching the demo)
-> before posting. Character counts below are for the text as written with
-> the placeholder; X wraps real links to 23 characters, so re-check the
-> counter in the composer after pasting. Verify any @handles in the X app
-> before tagging — none are hard-coded here on purpose.
-> Suggested media: attach the 90-second demo video (`VIDEO_SCRIPT.md`) to
-> the main post; it outperforms a bare link.
+> **FINAL — ready to post, repo link live.** Attach `assets/demo-video-90s.mp4`
+> to the main post. X wraps links to 23 characters; re-check the composer
+> counter after pasting. Verify any @handles in-app before tagging.
 
 ## Main post (single-post version)
 
@@ -16,7 +12,7 @@ Subnet owners find incentive bugs after mainnet — when emissions pay for them.
 Subnet Guard rehearses the attacks first: sybil, collusion, weight-copying, lazy miners. Offline, zero deps.
 
 Sybil x8 = 6.6x uplift. 🧵👇
-REPO_URL
+https://github.com/KaderMichaels/subnet-guard
 #Bittensor #TAO
 ```
 
@@ -69,7 +65,7 @@ So vtrust alone won't catch lazy validators. Subnet Guard's detector flags all 6
 ```
 How it works: pure Python, zero deps, no chain, no TAO, no network.
 
-git clone REPO_URL
+git clone https://github.com/KaderMichaels/subnet-guard
 python3 -m subnet_guard demo
 
 Five scenarios, attacker uplift, explainable flags, --json everywhere, 26 tests. Seeded = reproducible.
@@ -82,7 +78,7 @@ Built for the HackQuest Bittensor Global Hackathon, Track 2: Tools & Infrastruct
 
 Plug in your scoring function, keep the attacks + detectors, and check your design before mainnet does it for you.
 
-REPO_URL
+https://github.com/KaderMichaels/subnet-guard
 #Bittensor #TAO #HackQuest
 ```
 

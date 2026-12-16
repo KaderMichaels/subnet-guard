@@ -1,8 +1,7 @@
 # HackQuest Submission — Subnet Guard (paste-ready)
 
-> **Status: NOT SUBMITTED.** Every field below is final text ready to paste
-> into the HackQuest form. Replace the three placeholders first:
-> `REPO_URL`, `VIDEO_URL`, `[TEAM / BUILDER NAME]`.
+> **Status: NOT SUBMITTED — paste-ready.** Repo link + builder name are final;
+> only `VIDEO_URL` remains (fill after upload, see `SUBMIT_NOW.md`).
 > Event: 2026 Bittensor Global Hackathon, **Track 2: Tools & Infrastructure
 > ($3,000)**. Deadline: **2027-01-19 23:59 (UTC+8)**. Already registered.
 > Full publish sequence: see `PUBLISH_CHECKLIST.md`.
@@ -30,7 +29,7 @@ Track 2: Tools & Infrastructure
 ## Field: Team / builder
 
 ```
-[TEAM / BUILDER NAME]
+Kader Michaels
 ```
 
 ## Field: Short description (≈100 words, for cards/listings)
@@ -75,7 +74,7 @@ All numbers reproducible in one command (seed 7, 32 miners, 8 validators, kappa 
 ```
 Requires Python >= 3.10. Zero dependencies, fully offline.
 
-git clone REPO_URL subnet-guard
+git clone https://github.com/KaderMichaels/subnet-guard subnet-guard
 cd subnet-guard
 python3 -m subnet_guard demo                                  # all five scenarios
 python3 -m subnet_guard attack sybil --sybils 16              # bigger sybil attack
@@ -101,7 +100,7 @@ Subnet Guard is pure tooling for subnet builders: it deploys no subnet, spends n
 ## Field: Links
 
 ```
-GitHub repo (open source, MIT): REPO_URL
+GitHub repo (open source, MIT): https://github.com/KaderMichaels/subnet-guard
 Demo video (90 seconds): VIDEO_URL
 ```
 
@@ -125,10 +124,8 @@ Subnet Guard is a design-time simulator, not a chain client and not a mainnet em
 
 ## Pre-submit sanity (do not paste)
 
-- [ ] `REPO_URL` / `VIDEO_URL` / `[TEAM / BUILDER NAME]` replaced everywhere
-      (this file, README, X_POST.md).
-- [ ] Repo is public, README renders, `python3 -m subnet_guard demo` works
-      from a fresh clone.
+- [x] Repo URL + builder name replaced everywhere; only `VIDEO_URL` remains.
+- [x] Repo public (verified 2026-12-16); demo + 26 tests pass locally.
 - [ ] Video link opens without login.
 - [ ] Submitted before **2027-01-19 23:59 (UTC+8)**; confirmation
       screenshot saved.

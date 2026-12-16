@@ -1,5 +1,13 @@
 # Subnet Guard
 
+![Subnet Guard banner](assets/banner.svg)
+
+**Repo:** https://github.com/KaderMichaels/subnet-guard
+
+![The kappa cliff](assets/chart-kappa-cliff.svg)
+
+![Attacker uplift by scenario](assets/chart-attacker-uplift.svg)
+
 **Offline incentive simulator + anti-cheat test harness for Bittensor subnet designers.**
 
 Subnet owners usually discover incentive bugs *after* mainnet, when real
@@ -56,7 +64,7 @@ Requires Python ≥ 3.10. Zero dependencies — nothing to download, no network
 calls anywhere in the codebase.
 
 ```bash
-git clone REPO_URL subnet-guard
+git clone https://github.com/KaderMichaels/subnet-guard subnet-guard
 cd subnet-guard
 
 # Option A: run straight from source (no install step)

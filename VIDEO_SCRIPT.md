@@ -3,7 +3,7 @@
 > **Not recorded yet.** One continuous terminal recording + voiceover.
 > Total narration = 208 words ≈ 86–96 s at a calm pace (130–145 wpm). Every number spoken
 > appears on screen in the same shot — no claims without receipts.
-> Replace `REPO_URL` in the closing shot once the repo is public.
+> Replace `https://github.com/KaderMichaels/subnet-guard` in the closing shot once the repo is public.
 
 ## Before recording (2 minutes)
 
@@ -99,7 +99,7 @@ repo README headline table / `examples/` folder.
 > linked below."
 
 **End card (2 s, text overlay or spoken):**
-`Subnet Guard — REPO_URL — HackQuest Bittensor, Track 2`
+`Subnet Guard — https://github.com/KaderMichaels/subnet-guard — HackQuest Bittensor, Track 2`
 
 ## Command sequence (copy-paste for rehearsal)
 
@@ -124,7 +124,7 @@ Ran 26 tests in ... OK
 ## Upload notes
 
 - Title: `Subnet Guard — rehearse subnet attacks before mainnet (HackQuest Bittensor Track 2)`
-- Description: one-liner + `REPO_URL` + the four commands above, so viewers
+- Description: one-liner + `https://github.com/KaderMichaels/subnet-guard` + the four commands above, so viewers
   can reproduce without scrubbing the video.
 - Visibility: public or unlisted is fine as long as the link opens without
   login — test it in a private/incognito window before submitting.
