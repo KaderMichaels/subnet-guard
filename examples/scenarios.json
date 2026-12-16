@@ -1,0 +1,29 @@
+{
+  "note": "Reference runs (seed 7, 32 miners, 8 validators, kappa 0.5). Regenerate: python3 -m subnet_guard demo --json",
+  "scenarios": [
+    "honest",
+    "sybil",
+    "collusion",
+    "weight-copying",
+    "lazy"
+  ],
+  "headline_results": {
+    "honest_quality_correlation": 0.967918,
+    "honest_flags": 0,
+    "sybil_8_identities_share": 0.175519,
+    "sybil_8_identities_uplift_x": 6.566,
+    "sybil_16_identities_share": 0.323128,
+    "sybil_16_identities_uplift_x": 12.088,
+    "collusion_ring_share_capped_at": 0.022926,
+    "collusion_flags": 5,
+    "weight_copying_mean_vtrust": 0.924015,
+    "weight_copying_flags": 6,
+    "lazy_replay_pool_uplift_x": 7.009
+  },
+  "sample_outputs": [
+    "demo.txt",
+    "demo.json",
+    "sweep-kappa.txt",
+    "attack-sybil-16.json"
+  ]
+}

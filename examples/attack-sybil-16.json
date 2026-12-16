@@ -1,0 +1,92 @@
+[
+  {
+    "scenario": "sybil",
+    "seed": 7,
+    "kappa": 0.5,
+    "description": "1 operator -> 16 sybil identities, same quality 0.55, near-identical responses.",
+    "metrics": {
+      "miners": 48,
+      "gini_incentive": 0.341097,
+      "top5_share": 0.245629,
+      "quality_correlation": 0.957622,
+      "honest_share": 0.676872,
+      "mean_vtrust": 0.900178
+    },
+    "top_owners": [
+      [
+        "attacker",
+        0.323128461907448
+      ],
+      [
+        "miner-26",
+        0.053444201724991675
+      ],
+      [
+        "miner-28",
+        0.05139036780032763
+      ],
+      [
+        "miner-17",
+        0.04883390096673609
+      ],
+      [
+        "miner-16",
+        0.04603402361469166
+      ]
+    ],
+    "attacker_share": 0.323128,
+    "flags": [
+      {
+        "kind": "duplicate-responses",
+        "subjects": [
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47
+        ],
+        "severity": "high",
+        "evidence": {
+          "cluster_size": 16,
+          "cosine_threshold": 0.98
+        },
+        "message": "16 miners serve near-identical responses (possible sybil / replay pool)."
+      }
+    ],
+    "top_miners": [
+      [
+        26,
+        0.053444201724991675
+      ],
+      [
+        28,
+        0.05139036780032763
+      ],
+      [
+        17,
+        0.04883390096673609
+      ],
+      [
+        16,
+        0.04603402361469166
+      ],
+      [
+        14,
+        0.045926155733044004
+      ]
+    ],
+    "attacker_share_if_honest_single": 0.026731,
+    "attacker_uplift_x": 12.088
+  }
+]

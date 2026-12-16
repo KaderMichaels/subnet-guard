@@ -1,0 +1,6 @@
+$ python3 -m subnet_guard sweep --scenario collusion --values 0.3,0.4,0.5,0.6,0.7
+kappa=0.3: attacker_share=0.329005 quality_corr=0.021649 gini=0.471035 flags=5
+kappa=0.4: attacker_share=0.028736 quality_corr=0.943696 gini=0.421196 flags=5
+kappa=0.5: attacker_share=0.022926 quality_corr=0.939684 gini=0.443882 flags=5
+kappa=0.6: attacker_share=0.026176 quality_corr=0.91014 gini=0.466726 flags=5
+kappa=0.7: attacker_share=1.0 quality_corr=-0.375374 gini=0.93683 flags=9

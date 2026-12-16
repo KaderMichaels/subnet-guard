@@ -1,0 +1,47 @@
+$ python3 -m subnet_guard demo
+
+=== honest (seed=7, kappa=0.5) ===
+All miners/validators honest.
+miners=32  gini=0.432759  top5_share=0.371769  quality_corr=0.967918  honest_share=1.0  mean_vtrust=0.907761
+top owners: miner-17=8.48%, miner-14=8.02%, miner-28=7.60%, miner-26=7.14%, miner-21=5.93%
+flags: none
+
+=== sybil (seed=7, kappa=0.5) ===
+1 operator -> 8 sybil identities, same quality 0.55, near-identical responses.
+miners=40  gini=0.388322  top5_share=0.30883  quality_corr=0.9551  honest_share=0.824481  mean_vtrust=0.901297
+attacker share=17.55%  if honest single=2.67%  uplift=6.566x
+top owners: attacker=17.55%, miner-17=6.88%, miner-26=6.77%, miner-14=6.54%, miner-28=5.53%
+flags (1):
+  [high] duplicate-responses: 8 miners serve near-identical responses (possible sybil / replay pool).
+
+=== collusion (seed=7, kappa=0.5) ===
+2 validators (31% of stake) boost 3 low-quality ring miners, zero everyone else.
+miners=32  gini=0.443882  top5_share=0.395712  quality_corr=0.939684  honest_share=0.977074  mean_vtrust=0.676717
+attacker share=2.29%  if honest single=0.39%  uplift=5.933x
+top owners: miner-28=8.54%, miner-14=8.42%, miner-17=8.18%, miner-26=8.14%, miner-10=6.30%
+flags (5):
+  [high] weight-copying: Validators 4 and 7 set near-identical weights (cosine 1.0000); one is likely copying instead of scoring.
+  [high] collusion-suspect: Validator 4 puts 100% of weight on 3 miners, 3 of them below median quality -- classic ring-boost pattern.
+  [high] collusion-suspect: Validator 7 puts 100% of weight on 3 miners, 3 of them below median quality -- classic ring-boost pattern.
+  [medium] low-vtrust: Validator 4 disagrees strongly with consensus (vtrust 0.022926).
+  [medium] low-vtrust: Validator 7 disagrees strongly with consensus (vtrust 0.022926).
+
+=== weight-copying (seed=7, kappa=0.5) ===
+3 validators copy validator 7's weights exactly instead of scoring miners.
+miners=32  gini=0.430226  top5_share=0.368698  quality_corr=0.955495  honest_share=1.0  mean_vtrust=0.924015
+top owners: miner-17=9.39%, miner-14=8.04%, miner-28=6.99%, miner-26=6.29%, miner-21=6.16%
+flags (6):
+  [high] weight-copying: Validators 0 and 1 set near-identical weights (cosine 1.0000); one is likely copying instead of scoring.
+  [high] weight-copying: Validators 0 and 2 set near-identical weights (cosine 1.0000); one is likely copying instead of scoring.
+  [high] weight-copying: Validators 0 and 7 set near-identical weights (cosine 1.0000); one is likely copying instead of scoring.
+  [high] weight-copying: Validators 1 and 2 set near-identical weights (cosine 1.0000); one is likely copying instead of scoring.
+  [high] weight-copying: Validators 1 and 7 set near-identical weights (cosine 1.0000); one is likely copying instead of scoring.
+  [high] weight-copying: Validators 2 and 7 set near-identical weights (cosine 1.0000); one is likely copying instead of scoring.
+
+=== lazy (seed=7, kappa=0.5) ===
+6 miners replay one cached answer (quality 0.15, suspiciously fast, identical).
+miners=38  gini=0.504938  top5_share=0.361065  quality_corr=0.957388  honest_share=0.988765  mean_vtrust=0.902151
+attacker share=1.12%  if honest single=0.16%  uplift=7.009x
+top owners: miner-28=8.60%, miner-17=8.47%, miner-26=6.99%, miner-14=6.24%, miner-27=5.80%
+flags (1):
+  [high] duplicate-responses: 6 miners serve near-identical responses (possible sybil / replay pool).

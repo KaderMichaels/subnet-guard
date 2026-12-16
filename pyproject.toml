@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subnet-guard"
+version = "0.1.0"
+description = "Offline incentive simulator and anti-cheat test harness for Bittensor subnet designers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+keywords = ["bittensor", "subnet", "incentive-design", "sybil",
+            "anti-cheat", "simulator", "yuma-consensus"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Scientific/Engineering :: Simulation",
+]
+
+[project.scripts]
+subnet-guard = "subnet_guard.cli:main"
+
+[tool.setuptools]
+packages = ["subnet_guard"]
